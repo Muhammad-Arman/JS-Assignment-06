@@ -1,65 +1,109 @@
+// ==============================
 // Question 1
+// ==============================
 
-let firstName = "Muhammad";
-let lastName = "Arman";
-
-console.log("Question 1:");
-console.log(firstName + " " + lastName);
-
-// Question 2
-
+let firstName = "Arman";
+let lastName = "Hanif";
+let age = 16;
 let city = "Karachi";
 
-console.log("Question 2:");
-console.log("I live in " + city);
+console.log("First Name:", firstName);
+console.log("Last Name:", lastName);
+console.log("Age:", age);
+console.log("City:", city);
 
+
+// ==============================
+// Question 2
+// ==============================
+
+let num1 = 50;
+let num2 = 10;
+
+console.log("Addition:", num1 + num2);
+console.log("Subtraction:", num1 - num2);
+console.log("Multiplication:", num1 * num2);
+console.log("Division:", num1 / num2);
+console.log("Modulus:", num1 % num2);
+
+
+// ==============================
 // Question 3
+// ==============================
 
-let userName = prompt("Enter your name");
+let count = 10;
 
-console.log("Question 3:");
-console.log("Welcome " + userName);
+console.log("Original Value:", count);
+
+console.log("Post Increment:", count++);
+console.log("After Post Increment:", count);
+
+console.log("Pre Increment:", ++count);
+
+console.log("Post Decrement:", count--);
+console.log("After Post Decrement:", count);
+
+console.log("Pre Decrement:", --count);
 
 
+// ==============================
 // Question 4
+// ==============================
 
-let fName = prompt("Enter First Name");
-let lName = prompt("Enter Last Name");
+let x = 5;
 
-console.log("Question 4:");
-console.log(fName + " " + lName);
+console.log(x++); // 5
+console.log(++x); // 7
+console.log(x);   // 7
 
+
+// ==============================
 // Question 5
+// ==============================
 
-let favouriteColor = prompt("Enter your Favourite Color");
+console.log((10 + 5) * 2); // 30
+console.log(20 - 10 / 2);  // 15
+console.log((20 - 10) / 2); // 5
 
-console.log("Question 5:");
-console.log("Your favourite color is " + favouriteColor);
 
+// ==============================
 // Question 6
+// ==============================
 
-let country = "Pakistan";
-let cityName = "Karachi";
+let firstName1 = "Arman";
+let lastName1 = "Hanif";
 
-console.log("Question 6:");
-console.log("I live in " + cityName + ", " + country + ".");
+console.log("Hello " + firstName1 + " " + lastName1);
 
+
+// ==============================
 // Question 7
+// ==============================
 
-let name = prompt("Enter your Name");
-let userCity = prompt("Enter your City");
-let userCountry = prompt("Enter your Country");
+let userName = prompt("Enter your Name:");
+let userCity = prompt("Enter your City:");
 
-console.log("Question 7:");
-console.log("Hello " + name + "!");
-console.log("Welcome to " + userCity + ", " + userCountry + ".");
+console.log("Hello " + userName);
+console.log("Welcome to " + userCity);
 
+
+// ==============================
 // Question 8
+// ==============================
 
-let first = "Muhammad";
-let last = "Arman";
-let course = "MERN Stack";
+let userAge = prompt("Enter your Age:");
 
-console.log("Question 8:");
-console.log("Hello " + first + " " + last + "!");
-console.log("Welcome to the " + course + " Course.");
+if (userAge >= 18) {
+    console.log("You are eligible to vote.");
+}
+
+
+// ==============================
+// Question 9
+// ==============================
+
+let name = prompt("Enter your Name:");
+let language = prompt("Enter your Favourite Programming Language:");
+
+console.log("Hello " + name + "!");
+console.log("Your favourite programming language is " + language + ".");
